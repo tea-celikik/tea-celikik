@@ -25,5 +25,14 @@
 
 ---
 
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=tea-celikik&show_icons=true&theme=dark)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tea-celikik&layout=compact&theme=dark)
+
+---
+
 ## 📫 Contact
-- Email: teacelikik@icloud.com
+- Email:
+- teacelikik@icloud.com
+- teacelikik@gmail.com
