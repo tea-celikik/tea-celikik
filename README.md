@@ -26,6 +26,6 @@
 ---
 
 ## 📫 Contact
-- Email:
+Email:
 - teacelikik@icloud.com
 - teacelikik@gmail.com
