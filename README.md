@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋 I'm Tea Celikik
 
-<!--
-**tea-celikik/tea-celikik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+🔐 Interested in Cybersecurity  
+🌐 Networking & Linux Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technologies
+- Python
+- Java
+- Bash
+- Docker
+- Git
+- Linux
+- Cisco Networking
+- VirtualBox
+
+---
+
+## 🚀 Projects
+- 🔐 Drupal Exploit Lab (CVE-2018-7600)
+- 📡 WiFi QR Code Generator
+- 🌊 Centralized Distributed System (Java)
+
+---
+
+## 📫 Contact
+- Email: teacelikik@icloud.com
